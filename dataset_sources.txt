@@ -1,0 +1,132 @@
+
+=================================================================
+NGUON DU LIEU - MEDICAL AI ASSISTANT
+=================================================================
+
+=== CSV DATASETS (Kaggle - Mien phi) ===
+
+1. Disease Symptom Description Dataset
+   URL: kaggle.com/datasets/itachi9604/disease-symptom-description-dataset
+   Noi dung: Trieu chung va mo ta 41 benh pho bien
+   Dung luong: ~500KB
+
+2. Pima Indians Diabetes Database
+   URL: kaggle.com/datasets/uciml/pima-indians-diabetes-database
+   Noi dung: Du lieu benh tieu duong 768 benh nhan
+   Dung luong: ~24KB
+
+3. Heart Disease UCI
+   URL: kaggle.com/datasets/ronitf/heart-disease-uci
+   Noi dung: Du lieu benh tim 303 benh nhan, 14 chi so
+   Dung luong: ~33KB
+
+4. Breast Cancer Wisconsin
+   URL: kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
+   Noi dung: Phan loai ung thu vu lanh/ac tinh
+   Dung luong: ~125KB
+
+5. Stroke Prediction Dataset
+   URL: kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
+   Noi dung: Du lieu du doan dot quy 5110 benh nhan
+   Dung luong: ~316KB
+
+6. Indian Liver Patient Records
+   URL: kaggle.com/datasets/uciml/indian-liver-patient-records
+   Noi dung: Benh gan 583 benh nhan Viet Nam
+   Dung luong: ~91KB
+
+7. Chronic Kidney Disease
+   URL: kaggle.com/datasets/mansoordaku/ckdisease
+   Noi dung: Benh than man tinh 400 truong hop
+   Dung luong: ~48KB
+
+8. Drug Classification
+   URL: kaggle.com/datasets/prathamtripathi/drug-classification
+   Noi dung: Phan loai thuoc theo benh nhan
+   Dung luong: ~5KB
+
+9. Drugs Side Effects and Medical Condition
+   URL: kaggle.com/datasets/jithinanievarghese/drugs-side-effects-and-medical-condition
+   Noi dung: Tac dung phu 1000+ loai thuoc
+   Dung luong: ~5MB
+
+10. Medicine Recommendation System Dataset
+    URL: kaggle.com/datasets/noorsaeed/medicine-recommendation-system-dataset
+    Noi dung: He thong khuyen nghi thuoc theo trieu chung
+    Dung luong: ~2MB
+
+11. Parkinson's Disease Dataset
+    URL: kaggle.com/datasets/nidaguler/parkinsons-data-set
+    Noi dung: Du lieu benh Parkinson 195 truong hop
+    Dung luong: ~39KB
+
+12. COVID-19 Report
+    URL: kaggle.com/datasets/imdevskp/corona-virus-report
+    Noi dung: Du lieu dich COVID-19 toan cau
+    Dung luong: ~50MB
+
+=== IMAGE DATASETS (Kaggle - Mien phi) ===
+
+1. Blood Cell Images
+   URL: kaggle.com/datasets/paultimothymooney/blood-cells
+   Noi dung: 12,500 anh te bao mau - 4 loai
+   Class: EOSINOPHIL, LYMPHOCYTE, MONOCYTE, NEUTROPHIL
+   Dung luong: ~2.5GB
+
+2. Cell Images for Detecting Malaria
+   URL: kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria
+   Noi dung: 27,558 anh te bao - sot ret va binh thuong
+   Class: Parasitized, Uninfected
+   Dung luong: ~357MB
+
+3. Leukemia Classification
+   URL: kaggle.com/datasets/andrewmvd/leukemia-classification
+   Noi dung: Phan loai ung thu mau - 4 giai doan
+   Class: benign, early, pre, pro
+   Dung luong: ~700MB
+
+4. Monkeypox Skin Lesion Dataset
+   URL: kaggle.com/datasets/nafin59/monkeypox-skin-lesion-dataset
+   Noi dung: Ton thuong da do dau mua khi va benh khac
+   Class: Monkeypox, Others
+   Dung luong: ~500MB
+
+5. Tuberculosis TB Chest X-ray Dataset
+   URL: kaggle.com/datasets/tawsifurrahman/tuberculosis-tb-chest-xray-dataset
+   Noi dung: Anh X-quang nguc - lao phoi va binh thuong
+   Class: Normal, Tuberculosis
+   Dung luong: ~502MB
+
+=== MO HINH AI ===
+
+Mo hinh ngon ngu: Gemini 2.5 Flash (Google)
+   URL: aistudio.google.com/apikey
+   Ghi chu: Lay API key mien phi, 15 request/phut
+
+Mo hinh phan loai anh: MobileNetV2 (Transfer Learning)
+   Framework: TensorFlow / Keras
+   Input: 224x224 RGB
+   Pretrained: ImageNet (1.2M anh, 1000 class)
+
+=================================================================
+HUONG DAN CHAY
+=================================================================
+
+1. Cai thu vien:
+   pip install streamlit google-generativeai tensorflow pillow scikit-learn
+
+2. Lay Gemini API key:
+   Truy cap: aistudio.google.com/apikey
+   Dien key vao dong GEMINI_KEY trong app.py
+
+3. Chay Jupyter Notebook:
+   jupyter notebook medical_ai.ipynb
+   Chay tung cell tu Cell 1 den Cell 10
+
+4. Chay Streamlit app:
+   streamlit run app.py
+
+5. Mo trinh duyet:
+   http://localhost:8501
+
+=================================================================
